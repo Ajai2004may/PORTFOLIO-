@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Feedback | Ajai K</title>
+<style>
+  body {
+    background: #0b1220;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav {
+    background: #020617;
+    padding: 14px;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav ul li a {
+    color: #e5e7eb;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  nav ul li a:hover {
+    background: #38bdf8;
+    color: #0b1220;
+  }
+
+  section {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+  }
+
+  h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 20px;
+  }
+
+  .card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 12px rgba(0,0,0,0.4);
+  }
+
+  .card input, .card textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: #0b1220;
+    color: #e5e7eb;
+    font-size: 16px;
+    transition: border-color 0.3s;
+  }
+
+  .card input:focus, .card textarea:focus {
+    border-color: #38bdf8;
+    outline: none;
+  }
+
+  .btn {
+    background-color: #38bdf8;
+    color: #0b1220;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+  }
+
+  .btn:hover {
+    background-color: #0ea5e9;
+  }
+
+  #feedback-status {
+    margin-top: 15px;
+    color: #38bdf8;
+    text-align: center;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="certifications.html">Certifications</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+  </ul>
+</nav>
+
+<section>
+  <h2>Feedback</h2>
+
+  <div class="card">
+    <form id="feedback-form">
+      <input type="text" name="user_name" placeholder="Your Name" required>
+      <textarea name="user_feedback" placeholder="Your Feedback" required rows="5"></textarea>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+    <p id="feedback-status"></p>
+  </div>
+</section>
+
+<!-- EmailJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  // Initialize EmailJS
+  emailjs.init("YOUR_USER_ID"); // Replace with your EmailJS user ID
+
+  document.getElementById("feedback-form").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    emailjs.sendForm(
+      "YOUR_SERVICE_ID",    // Replace with your EmailJS service ID
+      "YOUR_TEMPLATE_ID",   // Replace with your EmailJS template ID
+      this
+    ).then(
+      function(){
+        document.getElementById("feedback-status").innerText = "Thank you for your feedback!";
+      },
+      function(error){
+        document.getElementById("feedback-status").innerText = "Failed to send feedback.";
+        console.error(error);
+      }
+    );
+
+    this.reset();
+  });
+</script>
+
+</body>
+</html>

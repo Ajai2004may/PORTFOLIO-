@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Skills | Ajai K</title>
+<style>
+  body {
+    background: #0b1220;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav {
+    background: #020617;
+    padding: 14px;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav ul li a {
+    color: #e5e7eb;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: background 0.3s, color 0.3s;
+    border-radius: 4px;
+  }
+
+  nav ul li a:hover {
+    background: #38bdf8;
+    color: #0b1220;
+  }
+
+  section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+  }
+
+  h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 20px;
+  }
+
+  h3 {
+    margin-top: 30px;
+    color: #a5b4fc;
+  }
+
+  .skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 15px;
+  }
+
+  .skill-card {
+    background: #1e293b;
+    padding: 15px 20px;
+    border-radius: 8px;
+    flex: 1 1 200px;
+    text-align: center;
+    transition: transform 0.3s, background 0.3s;
+  }
+
+  .skill-card:hover {
+    transform: translateY(-5px);
+    background: #334155;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="certifications.html">Certifications</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+  </ul>
+</nav>
+
+<section>
+  <h2>Skills</h2>
+
+  <h3>Technical Skills</h3>
+  <div class="skills-container">
+    <div class="skill-card">Java</div>
+    <div class="skill-card">HTML, CSS, JavaScript</div>
+    <div class="skill-card">MySQL</div>
+  </div>
+
+  <h3>Non-Technical Skills</h3>
+  <div class="skills-container">
+    <div class="skill-card">Problem Solving</div>
+    <div class="skill-card">Communication</div>
+    <div class="skill-card">Team Work</div>
+  </div>
+</section>
+
+</body>
+</html>

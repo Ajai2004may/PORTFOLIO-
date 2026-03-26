@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education | Ajai K</title>
+<style>
+  body {
+    background: #0b1220;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Navbar */
+  nav {
+    background: #020617;
+    padding: 14px;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav ul li a {
+    color: #e5e7eb;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  nav ul li a:hover {
+    background: #38bdf8;
+    color: #0b1220;
+  }
+
+  /* Section styling */
+  section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 30px;
+  }
+
+  /* Education cards */
+  .edu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .edu-card {
+    background: #1e293b;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 2px 4px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s, background 0.3s;
+  }
+
+  .edu-card:hover {
+    transform: translateY(-5px);
+    background: #334155;
+  }
+
+  .edu-card h3 {
+    color: #38bdf8;
+    margin: 0 0 8px 0;
+  }
+
+  .edu-card p {
+    margin: 5px 0;
+    color: #cbd5e1;
+    line-height: 1.5;
+  }
+
+  .edu-card span {
+    font-weight: bold;
+    color: #a5b4fc;
+  }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    .edu-card {
+      padding: 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="certifications.html">Certifications</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+  </ul>
+</nav>
+
+<section>
+  <h2>Education</h2>
+
+  <div class="edu-container">
+    <div class="edu-card">
+      <h3>Bachelor of Science in Computer Science (BSc)</h3>
+      <p>Hindustan College of Arts and Science, Kelambakkam</p>
+      <p>2022 – 2025 | <span>76.21%</span></p>
+    </div>
+
+    <div class="edu-card">
+      <h3>Higher Secondary Certificate (HSC)</h3>
+      <p>Prince Matriculation Higher Secondary School, Madipakkam</p>
+      <p>2021 – 2022 | <span>88.3%</span></p>
+    </div>
+
+    <div class="edu-card">
+      <h3>Secondary School Leaving Certificate (SSLC)</h3>
+      <p>Prince Matriculation Higher Secondary School, Madipakkam</p>
+      <p>2019 – 2020 | <span>67.6%</span></p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

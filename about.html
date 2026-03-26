@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Ajai K</title>
+<style>
+  body {
+    background: #0b1220;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Navbar */
+  nav {
+    background: #020617;
+    padding: 14px;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav ul li a {
+    color: #e5e7eb;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  nav ul li a:hover {
+    background: #38bdf8;
+    color: #0b1220;
+  }
+
+  section {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 30px;
+  }
+
+  .about-card {
+    background: #1e293b;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 2px 4px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s, background 0.3s;
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  .about-card:hover {
+    transform: translateY(-5px);
+    background: #334155;
+  }
+
+  @media (max-width: 600px) {
+    .about-card {
+      padding: 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="certifications.html">Certifications</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+  </ul>
+</nav>
+
+<section>
+  <h2>About Me</h2>
+
+  <div class="about-card">
+    <p>Entry-level Computer Science graduate seeking a fresher or trainee role. Interested in software development and web technologies.</p>
+  </div>
+</section>
+
+</body>
+</html>
